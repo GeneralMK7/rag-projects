@@ -7,6 +7,7 @@ pandas
 scipy
 scikit-learn
 matplotlib
+langchain_text_splitters
 torch
 transformers
 tqdm
@@ -14,6 +15,7 @@ openai
 gradio
 langchain
 langchain-core
+sentence-transformers
 langchain-text-splitters
 langchain-openai
 langchain-chroma
